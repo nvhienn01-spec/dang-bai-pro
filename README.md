@@ -22,6 +22,7 @@ Hướng dẫn chi tiết nằm trong file `HUONG_DAN_SU_DUNG.txt` đi kèm.
 - **Nhiều tab trong 1 cửa sổ** – mỗi tab chọn 1 Page, chạy song song, quy trình riêng.
 - **Đăng ngay** (giãn cách ngẫu nhiên, tạm dừng / dừng, đăng lại hàng lỗi) hoặc **hẹn giờ**.
 - Nạp bài từ **Excel**, dán thẳng từ Excel, hoặc chọn **thư mục video**; hỗ trợ **link TikTok** (tự tải **bản HD cao nhất**, không logo; nguồn tikwm, dự phòng tikmate; lỗi thì thử lại 3 lần).
+- **Tự bật nhãn AI** – video TikTok mà TikTok đã gắn nhãn AI thì đăng xong tool tự bật nhãn "Thông tin về AI" cho bài trên Facebook.
 - **Cột ID bài viết** – lấy đúng ID bài (kể cả bài video Facebook còn đang xử lý), bấm đúp để copy, copy cả cột.
 - **Tự xoá video sau khi đăng** cho nhẹ máy (video của bạn vào Thùng rác, video tạm TikTok xoá hẳn).
 - Tự **kiểm tra token** các Page, nhật ký lọc theo tab / lỗi, thanh trạng thái, nhớ các tab khi mở lại.
